@@ -293,6 +293,7 @@ section { padding: 7rem 3rem; position: relative; }
 #skills { background: var(--bg); }
 .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 1rem; }
 .skill-chip {
+  display: flex; align-items: center; justify-content: center; text-align: center;
   background: var(--card); border: 1px solid var(--border);
   padding: 1rem 1.2rem;
   font-family: 'Montserrat', sans-serif; font-size: 0.72rem; font-weight: 700;
@@ -304,7 +305,7 @@ section { padding: 7rem 3rem; position: relative; }
 }
 .skill-chip:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-3px); box-shadow: 0 8px 24px var(--glow); }
 .skill-chip:hover::after { width: 100%; }
-.skill-dot { display: inline-block; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); margin-right: 0.5rem; vertical-align: middle; }
+.skill-dot { display: inline-block; text-align: center; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); margin-right: 0.5rem; vertical-align: middle; }
 
 /* ── EXPERIENCE ── */
 #experience { background: var(--surface); }
@@ -483,14 +484,15 @@ footer {
 <div class="marquee-wrap">
   <div class="marquee-track" id="marquee">
     <div class="marquee-item">React JS <span>✦</span></div>
-    <div class="marquee-item">Next JS <span>✦</span></div>
     <div class="marquee-item">TypeScript <span>✦</span></div>
     <div class="marquee-item">React Native <span>✦</span></div>
     <div class="marquee-item">Tailwind CSS <span>✦</span></div>
     <div class="marquee-item">GSAP <span>✦</span></div>
+    <div class="marquee-item">Three Js <span>✦</span></div>
     <div class="marquee-item">Redux <span>✦</span></div>
     <div class="marquee-item">REST APIs <span>✦</span></div>
     <div class="marquee-item">Material UI <span>✦</span></div>
+    <div class="marquee-item">Next JS <span>✦</span></div>
     <div class="marquee-item">React JS <span>✦</span></div>
     <div class="marquee-item">HTML <span>✦</span></div>
     <div class="marquee-item">CSS <span>✦</span></div>
@@ -500,6 +502,7 @@ footer {
     <div class="marquee-item">Git & Github <span>✦</span></div>
     <div class="marquee-item">Wordpress <span>✦</span></div>
     <div class="marquee-item">Next Js<span>✦</span></div>
+    <div class="marquee-item">Three Js<span>✦</span></div>
   </div>
 </div>
 
@@ -545,16 +548,24 @@ footer {
     <div class="skill-chip reveal"><span class="skill-dot"></span>Tailwind CSS</div>
     <div class="skill-chip reveal"><span class="skill-dot"></span>JavaScript</div>
     <div class="skill-chip reveal"><span class="skill-dot"></span>React JS</div>
-    <div class="skill-chip reveal"><span class="skill-dot"></span>Redux</div>
+    <div class="skill-chip reveal"><span class="skill-dot"></span>Redux </div>
+    <div class="skill-chip reveal"><span class="skill-dot"></span>Zustand</div>
+    <div class="skill-chip reveal"><span class="skill-dot"></span>TanStack Query</div>
     <div class="skill-chip reveal"><span class="skill-dot"></span>Next JS</div>
+    <div class="skill-chip reveal"><span class="skill-dot"></span>Three JS</div>
     <div class="skill-chip reveal"><span class="skill-dot"></span>TypeScript</div>
-    <div class="skill-chip reveal"><span class="skill-dot"></span>React Native</div>
+    <div class="skill-chip reveal"><span class="skill-dot"></span>API Integration</div>
     <div class="skill-chip reveal"><span class="skill-dot"></span>Material UI</div>
     <div class="skill-chip reveal"><span class="skill-dot"></span>Context API</div>
     <div class="skill-chip reveal"><span class="skill-dot"></span>Axios</div>
     <div class="skill-chip reveal"><span class="skill-dot"></span>REST APIs</div>
     <div class="skill-chip reveal"><span class="skill-dot"></span>Git</div>
+    <div class="skill-chip reveal"><span class="skill-dot"></span>GitHub</div>
+    <div class="skill-chip reveal"><span class="skill-dot"></span>CI/CD</div>
+    <div class="skill-chip reveal"><span class="skill-dot"></span>Three.js</div>
+    <div class="skill-chip reveal"><span class="skill-dot"></span>Jest</div>
     <div class="skill-chip reveal"><span class="skill-dot"></span>GSAP</div>
+    <div class="skill-chip reveal"><span class="skill-dot"></span>React Native</div>
   </div>
 </section>
 
